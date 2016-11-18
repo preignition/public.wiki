@@ -1,20 +1,23 @@
 # Porfolio Management
 
-The Portfolio Management is designed to monitor user activities for a certain [program coverage](terminology#program-coverage) and administer accounts and businesses attached to the same coverage.
+The Portfolio Management is designed to monitor user activities for a certain [program coverage](terminology#program-coverage), and administer accounts and businesses attached to the active coverage.
 
-Only [stewards](terminology#steward) and application administrators can access portfolio management data. 
+Only [stewards](terminology#steward) and application administrators have access to portfolio management data. 
 
 The Portfolio Management comprises of 4 views: 
 
-- [Businesses](#Businesses)
-- [Stewardship](#Stewardship)
-- [Online Users](#Online-Users)
-- [Recent Events](#Recent-Events)
+- [Businesses](#businesses)
+- [Stewardship](#stewardship)
+- [Online Users](#online-users)
+- [Recent Events](#recent-events)
 
 ## Businesses
-This view shows the list of businesses registered against the current program coverage. The details provided are the business name, the username and email of the owner of the business, the registration date, its sector, the overall score and the live user status (whether the user is currently on-line, idle or signed out)
+This view shows the list of businesses registered against the current program coverage. The details provided are the business name, the username and email of the owner of the business, the registration date, its sector, the overall score and the live user status (whether the user is currently on-line, idle or signed out).
+
+In the future, this view will be used to trigger specific actions towards selected businesses (e.g. send messages or push notification, get the list of all email adressse, export all business data).
 
 >![overview of all businesses.](images/portfolio-overview.png)*overview of all businesses registered under the active program coverage.*
+
 
 To view detailed information about a business, click on the business name.
 
@@ -42,6 +45,7 @@ This view lists recent events relevant to the active program coverage (e.g. new 
 
 
 ## Current status and Potential further development 
-There is still a lot of potential improvement for the portfolio management, in terms of data content, application processes and interactivity.
+There is still a lot of potential improvement for the portfolio management, in terms of data content, application processes and interactivity. 
+The realtime nature of preignition infrastructure open doors to rich and dynamic interaction between application users. Stay tuned!
 
 
