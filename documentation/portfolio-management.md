@@ -10,7 +10,7 @@ The Portfolio Management comprises of 4 views:
 
 ## Businesses
 
->![overview of all businesses.](../images/portfolio-overview.png)*overview of all businesses*
+>![overview of all businesses.](images/portfolio-overview.png)*overview of all businesses*
 
 ## Stewardship
 
