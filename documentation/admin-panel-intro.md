@@ -5,8 +5,8 @@ The admin panel it the main entry point performing key admin tasks, like applica
 ![screenshot of the admin panel.](https://github.com/preignition/public/wiki/images/admin-panel.png)*screenshot of the admin panel*
 
 ## Admin features
-- [users](https://github.com/preignition/public/wiki/documentation/admin-panel-users)
-- [surveys](https://github.com/preignition/public/wiki/documentation/admin-panel-surveys)
-- [workflow](https://github.com/preignition/public/wiki/documentation/admin-panel-workflow)
-- [settings](https://github.com/preignition/public/wiki/documentation/admin-panel-settings)
+- [users](https://github.com/preignition/public/wiki/admin-panel-users)
+- [surveys](https://github.com/preignition/public/wiki/admin-panel-surveys)
+- [workflow](https://github.com/preignition/public/wiki/admin-panel-workflow)
+- [settings](https://github.com/preignition/public/wiki/admin-panel-settings)
 

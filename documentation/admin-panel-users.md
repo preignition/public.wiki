@@ -7,7 +7,7 @@ The `user management view` comprises of two menu item: `user groups` and `users`
 >![screenshot of user management view.](https://github.com/preignition/public/wiki/images/user-management.png)*screenshot of the user management view*
 
 ## User Groups
-The main view displays the list of existing group ([view generic list](https://github.com/preignition/public/wiki/documentation/features-list-actions))
+The main view displays the list of existing group ([view generic list](https://github.com/preignition/public/wiki/features-list-actions))
 
 A `user group` has a name, a type, a description and members. The type of a group determines whether it can be viewed by all users (when type is `open`) or only by the group members (when type is `private`).
 

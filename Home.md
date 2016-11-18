@@ -8,14 +8,14 @@ Content of this wiki :
 
 ### App documentation
 #### Main Application
-- [edit-question (to be changed - editing questions will soon be only available from the admin panel)](https://github.com/preignition/public/wiki/documentation/edit-question)
+- [edit-question (to be changed - editing questions will soon be only available from the admin panel)](https://github.com/preignition/public/wiki/edit-question)
 
 #### Admin Panel 
-- [intro](https://github.com/preignition/public/wiki/documentation/admin-panel-intro)
-- [users](https://github.com/preignition/public/wiki/documentation/admin-panel-users)
-- [surveys](https://github.com/preignition/public/wiki/documentation/admin-panel-surveys)
-- [workflow](https://github.com/preignition/public/wiki/documentation/admin-panel-workflow)
-- [settings](https://github.com/preignition/public/wiki/documentation/admin-panel-settings)
+- [intro](https://github.com/preignition/public/wiki/admin-panel-intro)
+- [users](https://github.com/preignition/public/wiki/admin-panel-users)
+- [surveys](https://github.com/preignition/public/wiki/admin-panel-surveys)
+- [workflow](https://github.com/preignition/public/wiki/admin-panel-workflow)
+- [settings](https://github.com/preignition/public/wiki/admin-panel-settings)
 
 ### Dev resources
 - [product feature set](https://github.com/preignition/public/wiki/productFeatureSet)
