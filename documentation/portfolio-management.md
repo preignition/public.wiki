@@ -1,0 +1,18 @@
+# Porfolio Management
+
+The Portfolio Management is designed to monitor user activities for a certain [program coverage](../terminology#preogram-coverage) and administer accounts and businesses attached to the same coverage. It comprises of 4 views: 
+
+- [Businesses](#Businesses)
+- [Stewardship](#Stewardship)
+- [Online Users](#Online-Users)
+- [Recent Events](#Recent-Events)
+
+## Businesses
+
+>![overview of all businesses.](../../images/portfolio-overview.png)*overview of all businesses*
+
+## Stewardship
+
+## Online Users
+
+## Recent Events

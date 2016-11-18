@@ -2,32 +2,19 @@
 The Pre-Ignition App is a innovative and interactive web application designed for entrepreneurs - initially in Bangladesh - who are serious about growing their businesses and need to access finance in order to 
 achieve this.
 
-## Content
+## Content - App documentation
 
-Content of this wiki : 
+### Portfolio 
+- [manage portfolio](https://github.com/preignition/public/wiki/portfolio-management) - main tools and view for managing portfolio
+- [program coverage](https://github.com/preignition/public/wiki/program-coverage) - set-up program coverage
 
-### App documentation
-#### Main Application
-- [edit-question (to be changed - editing questions will soon be only available from the admin panel)](https://github.com/preignition/public/wiki/edit-question)
-
-#### Admin Panel 
-- [intro](https://github.com/preignition/public/wiki/admin-panel-intro)
+### Admin Panel 
+- [intro](https://github.com/preignition/public/wiki/admin-panel-intro) 
 - [users](https://github.com/preignition/public/wiki/admin-panel-users)
 - [surveys](https://github.com/preignition/public/wiki/admin-panel-surveys)
 - [workflow](https://github.com/preignition/public/wiki/admin-panel-workflow)
 - [settings](https://github.com/preignition/public/wiki/admin-panel-settings)
 
-### Dev resources
-- [product feature set](https://github.com/preignition/public/wiki/productFeatureSet)
-- [development strategy](https://github.com/preignition/public/wiki/development-strategy)
-- [open questions](https://github.com/preignition/public/wiki/questions)
+### Misc
+- [edit-question (to be changed - editing questions will soon be only available from the admin panel)](https://github.com/preignition/public/wiki/edit-question)
 
-### licence 
-- [pre-ignition license](https://gitlab.com/christophe-g/pre-ignition/blob/master/LICENSE.md)
-
-### Structure of the main pre-ignition web-site 
-Those are working documents - we use them to agree on the text to appear on the main web-site
-
-- [home-page](https://github.com/preignition/public/wiki/web/web-home)
-- [introduction page](https://github.com/preignition/public/wiki/web/web-intro)
-- [video Page](https://github.com/preignition/public/wiki/web/web-video)
