@@ -32,7 +32,7 @@ Not yet developed.
 
 ## Online Users
 
-The online users view lists users that are currently online and using the application. In the future, fhis real-time information could allow a higher level of interaction between users and stewards (e.g initiate online chat with online users). 
+This view lists users that are currently online and using the application. In the future, this real-time information could allow a richer type of interaction between users and stewards (e.g initiate online chat, push notification, ...). 
 
 A second tab displays the latest connection time for users belonging to this program coverage.
 
