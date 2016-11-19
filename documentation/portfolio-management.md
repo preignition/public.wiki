@@ -1,6 +1,7 @@
 # Porfolio Management
 
 The Portfolio Management is designed to monitor user activities for a certain [program coverage](terminology#program-coverage), and administer accounts and businesses attached to the active coverage.
+It is accessible from [preignition.org/analytics/portfolio](https://preignition.org/analytics/portfolio)
 
 Only [stewards](terminology#steward) and application administrators have access to portfolio management data. 
 
