@@ -1,1 +1,1 @@
-![](images/icon-32.png) *preignition wiki* - [home](home) - [terminology](terminology)
+![](https://github.com/preignition/public/wiki/images/icon-32.png) *preignition wiki* - [home](home) - [terminology](terminology)

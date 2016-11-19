@@ -16,5 +16,5 @@ achieve this.
 
 ### Misc
 - [misc](https://github.com/preignition/public/wiki/misc) - miscellaneous items
-- [terminology](https://github.com/preignition/public/wiki/termionology) - explaining important terms with respect to the app architecture
+- [terminology](https://github.com/preignition/public/wiki/terminology) - explaining important terms with respect to the app architecture
 
