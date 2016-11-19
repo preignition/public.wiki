@@ -15,3 +15,11 @@ When a new user is referred to the site from a generic link (ie. without the cov
 This second way to attach a user against a Program Coverage is less transparent for the user. Therefore the first approach should be used whenever possible (e.g. making sure that the referential link in an invitation mail on on a web page is correct).
 
 A user can register himself against more than one program coverage (yet to implement).
+
+## Changing the look and feel of the app
+Preignition allows users to change the look and feel of the app. 
+For this, activate the `app setting` menu on the top right corner and select another theme.
+
+
+>![changing the theme](images/app-theme.png)*changing the theme - new colors and feel*
+
